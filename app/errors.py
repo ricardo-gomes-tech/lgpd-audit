@@ -27,3 +27,7 @@ class OllamaTimeoutError(OllamaError):
 
 class OllamaModelError(OllamaError):
     """O modelo configurado não está disponível no Ollama."""
+
+
+class OllamaEndpointNotFound(OllamaError):
+    """A rota chamada não existe nesta versão do Ollama."""

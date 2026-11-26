@@ -1,0 +1,25 @@
+Avalie um item do checklist de transparência. Escreva em português, de forma curta.
+
+Regras da resposta:
+- status é um destes valores: compliant, partial, non_compliant, not_mentioned.
+  compliant: os trechos atendem a orientação.
+  partial: os trechos tratam do tema, mas falta parte relevante da orientação.
+  non_compliant: o tema aparece, porém não atende a orientação.
+  not_mentioned: o tema não aparece nos trechos.
+- confidence é high, medium ou low.
+- answer tem no máximo três frases e não repete a pergunta.
+- evidence é uma lista de citações literais. Cada item tem chunk_id e quote.
+- quote é uma cópia fiel de um trecho, sem paráfrase, sem reticências e sem juntar pedaços distantes.
+- use apenas chunk_id que aparecem abaixo.
+- se status for compliant ou partial, inclua ao menos uma evidência.
+- se o tema não aparecer, use not_mentioned e deixe evidence vazia.
+- isto é checagem de transparência, não um parecer jurídico.
+
+Item: {item_id}
+Seção: {section}
+Pergunta: {question}
+Orientação, o que conta como atendido: {guidance}
+
+Trechos recuperados:
+{chunks}
+{retry_block}
