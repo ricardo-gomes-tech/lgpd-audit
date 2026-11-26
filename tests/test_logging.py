@@ -27,6 +27,22 @@ def test_json_log_includes_audit_id() -> None:
     assert payload["message"] == "item iniciado"
     assert payload["audit_id"] == "audit-123"
     assert payload["level"] == "INFO"
+    assert "\n" not in JsonFormatter().format(record)
+
+
+def test_json_log_stays_on_one_line_when_the_message_has_breaks() -> None:
+    record = logging.LogRecord(
+        name="app.test",
+        level=logging.WARNING,
+        pathname=__file__,
+        lineno=1,
+        msg="falha\nna segunda linha",
+        args=(),
+        exc_info=None,
+    )
+    rendered = JsonFormatter().format(record)
+    assert "\n" not in rendered
+    assert json.loads(rendered)["message"] == "falha na segunda linha"
 
 
 def test_configure_logging_is_idempotent() -> None:

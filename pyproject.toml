@@ -53,3 +53,7 @@ known-first-party = ["app", "evals"]
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 addopts = "-q"
+filterwarnings = [
+    "ignore:Using `httpx` with `starlette.testclient` is deprecated:starlette.exceptions.StarletteDeprecationWarning",
+    "ignore:SOCKS support in urllib3 requires the installation:urllib3.exceptions.DependencyWarning",
+]

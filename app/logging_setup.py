@@ -33,7 +33,7 @@ class JsonFormatter(logging.Formatter):
             "ts": datetime.now(UTC).isoformat(),
             "level": record.levelname,
             "logger": record.name,
-            "message": record.getMessage(),
+            "message": record.getMessage().replace("\n", " "),
             "audit_id": getattr(record, "audit_id", None),
         }
         for key in _EXTRA_KEYS:
@@ -43,7 +43,7 @@ class JsonFormatter(logging.Formatter):
             if value is not None:
                 payload[key] = value
         if record.exc_info:
-            payload["exc"] = self.formatException(record.exc_info)
+            payload["exc"] = self.formatException(record.exc_info).replace("\n", "\\n")
         return json.dumps(payload, ensure_ascii=False)
 
 
