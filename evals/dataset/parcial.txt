@@ -1,0 +1,47 @@
+POLÍTICA DE PRIVACIDADE
+Nuvem Sul Serviços ME
+CNPJ 12.345.678/0001-99
+Rua do Porto, 50, Porto Alegre/RS
+contato@nuvemsul.example
+
+1. Quem somos
+
+A Nuvem Sul Serviços ME é a controladora dos dados pessoais dos clientes do site nuvemsul.example.
+
+2. Dados
+
+Coletamos dados de cadastro e de uso do site.
+
+3. Finalidades
+
+Usamos os dados para prestar o serviço contratado de hospedagem de sites, emitir cobranças e responder chamados de suporte.
+
+4. Compartilhamento
+
+Compartilhamos dados cadastrais com o processador de pagamentos e com o provedor de infraestrutura que hospeda nossos servidores.
+
+5. Transferência internacional
+
+Os servidores do provedor de infraestrutura ficam nos Estados Unidos, e os dados de cadastro são transferidos para esse país para a prestação do serviço.
+
+6. Retenção
+
+Guardamos os dados pelo tempo necessário.
+
+7. Direitos
+
+O titular pode solicitar acesso, correção e exclusão dos seus dados pessoais.
+
+8. Contato
+
+Dúvidas gerais podem ser enviadas para contato@nuvemsul.example.
+
+9. Segurança
+
+Adotamos medidas de segurança adequadas para proteger os dados pessoais.
+
+10. Cookies
+
+Usamos cookies de analytics para entender quais páginas do site são mais visitadas.
+
+Empresa, CNPJ e domínio são fictícios e servem só para avaliação de software.

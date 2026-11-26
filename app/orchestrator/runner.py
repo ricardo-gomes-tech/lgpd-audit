@@ -38,6 +38,7 @@ def create_pending_audit(
     url: str | None = None,
     text: str | None = None,
     path: str | None = None,
+    source_label: str | None = None,
     settings: Settings | None = None,
 ) -> Audit:
     """Grava a auditoria antes do trabalho lento, para a API poder devolver o id."""
@@ -47,7 +48,7 @@ def create_pending_audit(
     elif path:
         source_type, source_ref = "file", path
     elif text is not None:
-        source_type, source_ref = "text", "inline"
+        source_type, source_ref = "text", source_label or "inline"
     else:
         raise ExtractionError("Informe uma URL, um arquivo ou um texto.")
 

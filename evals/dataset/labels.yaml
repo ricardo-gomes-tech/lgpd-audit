@@ -1,0 +1,57 @@
+# Rótulos humanos das políticas fictícias. inconclusive não é rótulo de documento:
+# esse estado só aparece quando o agente não consegue validar a própria resposta.
+policies:
+  - id: completa
+    file: completa.txt
+    title: Política de Privacidade da Aurora Digital Ltda.
+    expected:
+      controller.identification: compliant
+      data.collected: compliant
+      purposes: compliant
+      legal_bases: compliant
+      sharing.third_parties: compliant
+      transfer.international: compliant
+      retention: compliant
+      rights.list: compliant
+      rights.exercise: compliant
+      dpo.contact: compliant
+      security.measures: compliant
+      cookies: compliant
+      children.data: compliant
+      policy.updated_at: compliant
+  - id: parcial
+    file: parcial.txt
+    title: Política de Privacidade da Nuvem Sul Serviços ME
+    expected:
+      controller.identification: compliant
+      data.collected: partial
+      purposes: compliant
+      legal_bases: not_mentioned
+      sharing.third_parties: compliant
+      transfer.international: partial
+      retention: partial
+      rights.list: compliant
+      rights.exercise: not_mentioned
+      dpo.contact: partial
+      security.measures: partial
+      cookies: compliant
+      children.data: not_mentioned
+      policy.updated_at: not_mentioned
+  - id: fraca
+    file: fraca.txt
+    title: Política de Privacidade do App Rápido
+    expected:
+      controller.identification: not_mentioned
+      data.collected: non_compliant
+      purposes: non_compliant
+      legal_bases: not_mentioned
+      sharing.third_parties: partial
+      transfer.international: not_mentioned
+      retention: not_mentioned
+      rights.list: not_mentioned
+      rights.exercise: not_mentioned
+      dpo.contact: not_mentioned
+      security.measures: not_mentioned
+      cookies: non_compliant
+      children.data: not_mentioned
+      policy.updated_at: non_compliant

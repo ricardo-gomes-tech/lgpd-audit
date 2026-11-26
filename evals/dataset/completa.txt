@@ -1,0 +1,59 @@
+POLÍTICA DE PRIVACIDADE
+Aurora Digital Ltda.
+Última atualização: 15 de março de 2026. Versão 3.2.
+
+1. Controlador
+
+A Aurora Digital Ltda., inscrita no CNPJ 45.987.321/0001-10, com sede na Rua das Acácias, 120, Curitiba/PR, é a controladora dos dados pessoais tratados nesta política. O contato do controlador é privacidade@auroradigital.example.
+
+2. Dados coletados
+
+Coletamos as seguintes categorias de dados pessoais: identificação e contato, como nome, e-mail e telefone; dados de cadastro, como cargo e nome da empresa; dados de pagamento, limitados ao identificador da transação e aos quatro últimos dígitos do cartão; e dados de uso, como páginas visitadas, data e hora de acesso e identificador do dispositivo. Não coletamos dados de saúde nem biometria.
+
+3. Finalidades
+
+Tratamos esses dados para criar e manter a conta do cliente, emitir cobranças e notas da assinatura, prevenir fraudes e proteger a plataforma, e enviar comunicações de marketing apenas quando houver consentimento, com opção de cancelamento a qualquer momento.
+
+4. Bases legais
+
+A execução do contrato fundamenta o cadastro, a cobrança e o suporte. O consentimento fundamenta o marketing. O legítimo interesse fundamenta a prevenção a fraudes. Obrigações legais fundamentam a guarda de registros fiscais.
+
+5. Compartilhamento com terceiros
+
+Compartilhamos dados com as seguintes categorias de operadores: provedor de nuvem, processador de pagamentos e ferramenta de e-mail transacional. Não vendemos dados pessoais. Também podemos compartilhar dados quando uma autoridade exigir com base em obrigação legal.
+
+6. Transferência internacional
+
+Parte da infraestrutura de nuvem fica nos Estados Unidos, e há transferência internacional de dados de cadastro para esse provedor. Essa transferência apoia-se em cláusulas-padrão contratuais firmadas com o provedor. Não transferimos dados para outros países além desse provedor.
+
+7. Retenção
+
+Mantemos os dados da conta enquanto o contrato estiver ativo. Depois do encerramento, os dados de cadastro são eliminados em até 30 dias, salvo registros fiscais, que ficam guardados pelo prazo legal de cinco anos. Logs de segurança ficam armazenados por seis meses.
+
+8. Direitos dos titulares
+
+O titular pode pedir confirmação e acesso, correção de dados incompletos, eliminação dos dados tratados com consentimento, portabilidade, informação sobre os terceiros com quem compartilhamos dados e revogação do consentimento.
+
+9. Como exercer os direitos
+
+Para exercer seus direitos, envie um e-mail para privacidade@auroradigital.example com o assunto Pedido de titular. Respondemos em até 15 dias.
+
+10. Encarregado
+
+O encarregado pelo tratamento de dados é Marina Costa. O contato do encarregado é o e-mail dpo@auroradigital.example.
+
+11. Segurança
+
+Adotamos criptografia em trânsito (TLS), controle de acesso por perfil e registro das operações de consulta a dados de clientes em ambiente segregado de produção.
+
+12. Cookies
+
+Usamos cookies estritamente necessários para manter a sessão autenticada e cookies de analytics para medir audiência de páginas. Os cookies de analytics servem apenas a essa medição e podem ser recusados no navegador.
+
+13. Crianças e adolescentes
+
+Este serviço não se destina a menores de 18 anos. Não coletamos intencionalmente dados de crianças ou adolescentes. Se tomarmos conhecimento de um cadastro de menor, excluiremos os dados.
+
+14. Atualizações
+
+Esta política foi atualizada em 15 de março de 2026, versão 3.2. Empresa e domínio são fictícios e servem só para avaliação de software.
