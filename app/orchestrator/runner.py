@@ -23,8 +23,9 @@ from app.llm.client import OllamaClient
 from app.llm.prompts import PROMPT_VERSION
 from app.logging_setup import audit_id_var
 from app.orchestrator.answer import ItemOutcome, answer_item
-from app.orchestrator.checklist import load_checklist
+from app.orchestrator.checklist import ChecklistItem, load_checklist
 from app.orchestrator.consistency import ConsistencyFlag, ItemView, evaluate_consistency
+from app.reports.render import AuditReport, build_report
 from app.retrieval.query import vector_query_text
 from app.retrieval.search import hybrid_search
 
@@ -72,8 +73,8 @@ def run_audit(
     *,
     settings: Settings | None = None,
     llm: OllamaClient | None = None,
-) -> dict[str, object]:
-    """Roda o checklist e devolve itens e alertas. O relatório formatado vem depois."""
+) -> AuditReport:
+    """Roda o checklist e devolve o relatório. A CLI grava os arquivos."""
     settings = settings or get_settings()
     owns_llm = llm is None
     llm = llm or OllamaClient(settings)
@@ -91,7 +92,7 @@ def _run(
     audit_id: uuid.UUID,
     settings: Settings,
     llm: OllamaClient,
-) -> dict[str, object]:
+) -> AuditReport:
     audit = session.get(Audit, audit_id)
     if audit is None:
         raise LookupError(f"Auditoria {audit_id} não encontrada.")
@@ -119,26 +120,34 @@ def _run(
         audit.source_ref = source_ref[:1000]
         session.commit()
 
+        checklist = load_checklist(Path(settings.checklist_path))
         outcomes = _answer_checklist(
             session,
             audit_id=audit.id,
             document_id=document.id,
+            items=checklist.items,
             settings=settings,
             llm=llm,
         )
         flags = evaluate_consistency([_view(outcome) for outcome in outcomes])
-        payload = {
-            "audit_id": str(audit.id),
-            "document_id": str(document.id),
-            "items": [_outcome_dict(outcome) for outcome in outcomes],
-            "flags": [_flag_dict(flag) for flag in flags],
-        }
+        report = build_report(
+            audit_id=str(audit.id),
+            document_id=str(document.id),
+            source_type=source_type,
+            source_ref=source_ref,
+            chat_model=audit.chat_model,
+            embed_model=audit.embed_model,
+            prompt_version=audit.prompt_version,
+            checklist_disclaimer=checklist.disclaimer,
+            items=[_outcome_dict(outcome) for outcome in outcomes],
+            flags=[_flag_dict(flag) for flag in flags],
+        )
         audit.status = "completed"
-        audit.report = payload
+        audit.report = report.model_dump(mode="json")
         audit.finished_at = datetime.now(UTC)
         session.commit()
         logger.info("auditoria concluída")
-        return payload
+        return report
     except Exception as exc:
         session.rollback()
         failed = session.get(Audit, audit_id)
@@ -156,12 +165,12 @@ def _answer_checklist(
     *,
     audit_id: uuid.UUID,
     document_id: uuid.UUID,
+    items: list[ChecklistItem],
     settings: Settings,
     llm: OllamaClient,
 ) -> list[ItemOutcome]:
-    checklist = load_checklist(Path(settings.checklist_path))
     outcomes: list[ItemOutcome] = []
-    for item in checklist.items:
+    for item in items:
         logger.info("item iniciado", extra={"item_id": item.id})
         query = vector_query_text(item.question, item.search_hints)
         embedding = llm.embed([query])[0]
