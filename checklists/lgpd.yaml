@@ -1,0 +1,198 @@
+id: lgpd-transparency
+title: Checklist de transparência LGPD
+disclaimer: >
+  Checklist de transparência e boas práticas. Não é um parecer jurídico
+  e não esgota as obrigações da LGPD.
+items:
+  - id: controller.identification
+    section: controlador
+    question: A política identifica o controlador dos dados pessoais, com nome e um meio de contato ou documento?
+    search_hints:
+      - controlador
+      - "razão social"
+      - CNPJ
+      - "responsável pelo tratamento"
+    guidance: >
+      Atendido quando a política informa quem é o controlador, com nome
+      empresarial ou civil e ao menos um identificador, como CNPJ, endereço
+      ou canal de contato do controlador.
+
+  - id: data.collected
+    section: dados
+    question: A política informa quais dados pessoais são coletados?
+    search_hints:
+      - "dados coletados"
+      - "dados pessoais"
+      - "informações que coletamos"
+      - cadastro
+    guidance: >
+      Atendido quando há uma lista ou descrição concreta das categorias
+      de dados, por exemplo identificação, contato, pagamento ou navegação.
+      Menção genérica a dados, sem categorias, é parcial ou insuficiente.
+
+  - id: purposes
+    section: finalidades
+    question: A política informa as finalidades do tratamento?
+    search_hints:
+      - finalidade
+      - "para que usamos"
+      - "objetivos do tratamento"
+      - "utilizamos seus dados"
+    guidance: >
+      Atendido quando as finalidades são específicas, como prestação do
+      serviço, cobrança, segurança ou marketing. Uma frase genérica como
+      melhorar a experiência não basta.
+
+  - id: legal_bases
+    section: bases_legais
+    question: A política indica as bases legais usadas para o tratamento?
+    search_hints:
+      - "base legal"
+      - consentimento
+      - contrato
+      - "legítimo interesse"
+      - "obrigação legal"
+    guidance: >
+      Atendido quando relaciona o tratamento a bases reconhecíveis, como
+      execução de contrato, consentimento, obrigação legal ou legítimo
+      interesse. Citar a LGPD sem indicar a hipótese não basta.
+
+  - id: sharing.third_parties
+    section: compartilhamento
+    question: A política explica se há compartilhamento de dados com terceiros e, se houver, com quem?
+    search_hints:
+      - compartilhamento
+      - terceiros
+      - operadores
+      - fornecedores
+      - "não compartilhamos"
+    guidance: >
+      Atendido quando declara que não compartilha ou identifica categorias
+      de destinatários, como operadores, parceiros ou autoridades. Lista
+      nominal não é obrigatória neste checklist.
+
+  - id: transfer.international
+    section: transferencia
+    question: A política informa se há transferência internacional de dados e, em caso positivo, se indica salvaguardas?
+    search_hints:
+      - "transferência internacional"
+      - exterior
+      - "outros países"
+      - "cláusulas-padrão"
+      - "normas corporativas"
+    guidance: >
+      Atendido quando nega a transferência ou, se ela ocorre, indica o
+      destino em termos gerais e alguma salvaguarda, como cláusulas-padrão,
+      normas corporativas globais ou decisão de adequação. Mencionar a
+      transferência sem qualquer salvaguarda é parcial.
+
+  - id: retention
+    section: retencao
+    question: A política informa por quanto tempo os dados são mantidos ou qual é o critério de retenção?
+    search_hints:
+      - retenção
+      - "prazo de armazenamento"
+      - "tempo de guarda"
+      - descarte
+      - exclusão
+    guidance: >
+      Atendido quando há prazo, ainda que por categoria, ou critério
+      objetivo, como a duração da conta, um prazo legal ou o fim da
+      finalidade. Pelo tempo necessário, sem critério, é parcial.
+
+  - id: rights.list
+    section: direitos
+    question: A política informa os direitos dos titulares?
+    search_hints:
+      - "direitos do titular"
+      - acesso
+      - correção
+      - exclusão
+      - portabilidade
+      - revogação
+    guidance: >
+      Atendido quando lista direitos reconhecíveis, como acesso, correção,
+      eliminação, portabilidade, informação sobre compartilhamento ou
+      revogação do consentimento. Um único direito isolado é parcial.
+
+  - id: rights.exercise
+    section: direitos
+    question: A política explica como o titular pode exercer esses direitos?
+    search_hints:
+      - "exercer seus direitos"
+      - solicitação
+      - "canal de atendimento"
+      - formulário
+      - "e-mail"
+    guidance: >
+      Atendido quando indica um canal concreto, como e-mail, formulário ou
+      área logada, para o pedido do titular. Dizer apenas que o titular
+      pode solicitar, sem canal, é insuficiente.
+
+  - id: dpo.contact
+    section: encarregado
+    question: A política identifica o encarregado pelo tratamento ou o canal de contato dessa função?
+    search_hints:
+      - encarregado
+      - DPO
+      - "proteção de dados"
+      - privacidade@
+    guidance: >
+      Atendido quando nomeia o encarregado ou publica um canal de contato
+      específico dessa função. O contato genérico da empresa, sem vínculo
+      com a função, é parcial.
+
+  - id: security.measures
+    section: seguranca
+    question: A política descreve medidas de segurança usadas para proteger os dados?
+    search_hints:
+      - segurança
+      - criptografia
+      - "controle de acesso"
+      - "medidas técnicas"
+      - "medidas administrativas"
+    guidance: >
+      Atendido quando descreve ao menos uma medida técnica ou administrativa
+      concreta, como criptografia, controle de acesso ou registro de
+      operações. Uma frase genérica de que há medidas de segurança é parcial.
+
+  - id: cookies
+    section: cookies
+    question: A política explica o uso de cookies ou de tecnologias semelhantes?
+    search_hints:
+      - cookies
+      - "tecnologias de rastreamento"
+      - pixel
+      - identificadores
+    guidance: >
+      Atendido quando explica que usa ou não usa cookies, ou tecnologia
+      semelhante, e, se usa, indica a finalidade. Banner de consentimento
+      não é exigido por este item.
+
+  - id: children.data
+    section: criancas
+    question: A política trata do tratamento de dados de crianças e adolescentes?
+    search_hints:
+      - crianças
+      - adolescentes
+      - menores
+      - "consentimento dos pais"
+      - responsável
+    guidance: >
+      Atendido quando declara que o serviço não se dirige a crianças ou,
+      se houver tratamento, menciona o consentimento de pelo menos um dos
+      pais ou do responsável legal. Silêncio total não atende.
+
+  - id: policy.updated_at
+    section: transparencia
+    question: A política informa a data de atualização ou a versão?
+    search_hints:
+      - "última atualização"
+      - "atualizada em"
+      - vigência
+      - versão
+      - "data de revisão"
+    guidance: >
+      Atendido quando há uma data de atualização, vigência ou versão
+      identificável. Dizer que a política pode ser alterada, sem data,
+      é insuficiente.
